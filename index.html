@@ -60,6 +60,7 @@ const CONFIG = {
     { badge: '마무리 복습', color: '#2563EB', title: '프랑스 혁명 · 산업화와 제국주의 정리',
       desc: '기존 학습지와 수업 자료를 바탕으로 프랑스 혁명과 나폴레옹, 산업 혁명과 제국주의의 핵심 개념을 확인합니다.',
       links: [
+        { icon: '🎵', text: '프랑스 혁명 행진가 만들기', url: 'world/modern/revolution-march.html' },
         { icon: '🗽', text: '프랑스 혁명 수업 자료', url: 'world/modern/02. national_states.html' },
         { icon: '🏭', text: '산업화와 제국주의 수업 자료', url: 'world/modern/03. industrial_imperialism.html' },
         { icon: '📚', text: '세계사 빈칸 학습지 모음', url: 'review/review_worksheets.html' },
@@ -221,7 +222,7 @@ const CONFIG = {
   <p class="hero-eye fade-in">문시중학교 역사 수업 포털</p>
   <h1 class="fade-in d1">수업 자료부터 시험 대비까지,<br>한곳에서 확인하세요</h1>
   <p class="hero-desc fade-in d2">이번 주는 시험 준비와 학기 학습 마무리입니다. 수업 자료와 세계사 퀴즈 웹앱으로 핵심 내용을 복습하세요.</p>
-  <div class="hero-actions fade-in d3"><a href="https://skyiu2017-ux.github.io/munsi-world-history/" class="btn btn-w" target="_blank" rel="noopener noreferrer" aria-label="세계사 퀴즈 웹앱 새 탭에서 열기">🎮 세계사 퀴즈 풀기 ↗</a><a href="#week" class="btn btn-g">📝 이번 주 시험 준비</a><a href="#exam" class="btn btn-g">📋 시험 범위 · 자료</a></div>
+  <div class="hero-actions fade-in d3"><a href="world/modern/revolution-march.html" class="btn btn-w">🎵 프랑스 혁명 행진가 만들기</a><a href="https://skyiu2017-ux.github.io/munsi-world-history/" class="btn btn-w" target="_blank" rel="noopener noreferrer" aria-label="세계사 퀴즈 웹앱 새 탭에서 열기">🎮 세계사 퀴즈 풀기 ↗</a><a href="#week" class="btn btn-g">📝 이번 주 시험 준비</a><a href="#exam" class="btn btn-g">📋 시험 범위 · 자료</a></div>
 </div></section>
 
 <main>
@@ -344,6 +345,7 @@ document.querySelectorAll('.fade-in').forEach(el=>{el.style.animationPlayState='
 setTimeout(()=>{document.querySelectorAll('.fade-in').forEach(el=>{if(getComputedStyle(el).opacity==='0'){el.style.animationPlayState='paused';obs.observe(el)}})},100);
 
 const SEARCH_DATA = [
+  { title:"🎵 프랑스 혁명 행진가 만들기", url:"world/modern/revolution-march.html", keywords:["프랑스 혁명","프랑스혁명","라 마르세예즈","개사","행진가","수노","Suno","프롬프트"] },
   { title:"📄 ⑦ 프랑스 혁명 빈칸 학습지 (PDF)", url:"worksheets/4-3-french-revolution-blank.pdf", keywords:["세계사","역사1","프랑스혁명","나폴레옹","학습지","빈칸","PDF","⑦"] },
   { title:"📄 ⑧ 유럽의 산업화와 제국주의 빈칸 학습지 (PDF)", url:"worksheets/4-2-industrial-imperialism-blank.pdf", keywords:["세계사","역사1","산업혁명","제국주의","학습지","빈칸","PDF","⑧"] },
   { title:"🎮 세계사 퀴즈 웹앱 — 단원별·레벨업·60초 미궁 탈출", url:"https://skyiu2017-ux.github.io/munsi-world-history/", keywords:["세계사","역사1","역사①","시험준비","마무리","퀴즈","레벨업","미궁탈출","학급랭킹","225문항"] },
